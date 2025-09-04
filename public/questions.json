@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "question": "Which language is primarily used for web development?",
+        "options": ["Python", "JavaScript", "C++", "Java"],
+        "correctIndex": 1
+      },
+      {
+        "id": 2,
+        "question": "What does CSS stand for?",
+        "options": [
+          "Computer Style Sheets",
+          "Creative Style Sheets",
+          "Cascading Style Sheets",
+          "Colorful Style Sheets"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": 3,
+        "question": "Which of the following is NOT a JavaScript framework?",
+        "options": ["React", "Angular", "Django", "Vue"],
+        "correctIndex": 2
+      },
+      {
+        "id": 4,
+        "question": "What symbol is used to denote comments in JavaScript?",
+        "options": ["//", "/* */", "#", "<!-- -->"],
+        "correctIndex": 0
+      },
+      {
+        "id": 5,
+        "question": "Which method is used to add an element at the end of an array in JavaScript?",
+        "options": ["push()", "pop()", "shift()", "unshift()"],
+        "correctIndex": 0
+      }
+  ]
